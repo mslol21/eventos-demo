@@ -1,14 +1,10 @@
+import { previewMetadata } from '@/lib/seo';
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Metadata } from 'next';
 import { ArrowRight } from 'lucide-react';
 
-export const metadata: Metadata = {
-  title: 'Sobre a SD Eventos | Hospitalidade e Buffet a Domicílio',
-  description:
-    'Conheça a história e os valores da SD Eventos: gastronomia artesanal, pontualidade rigorosa e atendimento acolhedor para celebrações inesquecíveis em São Paulo.',
-};
+export const metadata = previewMetadata("/sobre", "Sobre o modelo SD Eventos", "Exemplo de página institucional para um buffet a domicílio, apresentando organização, atendimento e proposta de serviço.");
 
 const PILLARS = [
   {
@@ -33,7 +29,7 @@ const PILLARS = [
   },
 ];
 
-export function SobrePage() {
+function SobrePage() {
   return (
     <div className="py-16 sm:py-28 bg-[#FAF7F2] text-[#121815]">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 space-y-24 sm:space-y-36">
@@ -46,7 +42,7 @@ export function SobrePage() {
             Mais do que servir comida, cuidamos de momentos felizes.
           </h1>
           <p className="text-base sm:text-lg text-[#55635C] font-light leading-relaxed">
-            A SD Eventos nasceu da convicção de que quem convida merece celebrar junto aos seus familiares e amigos, sem a sobrecarga da cozinha ou a preocupação com o serviço.
+            Esta prévia demonstra como um buffet pode apresentar sua proposta de serviço e explicar ao anfitrião as opções para celebrar com familiares e amigos.
           </p>
         </div>
 
@@ -56,7 +52,7 @@ export function SobrePage() {
             <div className="relative aspect-[4/3] sm:aspect-[16/11] rounded-2xl overflow-hidden shadow-xl bg-stone-200">
               <Image
                 src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1200&q=85"
-                alt="Montagem de buffet e hospitalidade em evento da SD Eventos"
+                alt="Imagem ilustrativa de montagem de buffet e hospitalidade"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
@@ -70,10 +66,10 @@ export function SobrePage() {
               Hospitalidade levada ao seu espaço.
             </h2>
             <p className="text-sm sm:text-base text-[#55635C] font-light leading-relaxed">
-              O que começou como comemorações intimistas entre amigos rapidamente expandiu-se para uma estrutura profissional de buffet a domicílio. Levamos a gastronomia completa para casas, salões de condomínio, chácaras e empresas.
+              Exemplo de apresentação do conceito de buffet a domicílio para casas, salões de condomínio, chácaras e empresas. A trajetória real da empresa deve ser confirmada antes da publicação oficial.
             </p>
             <p className="text-sm sm:text-base text-[#55635C] font-light leading-relaxed">
-              Nossa operação integra equipe treinada de churrasqueiros, cozinheiros e atendimento, cuidando do transporte dos insumos, preparação in loco e higienização durante o evento.
+              O modelo organiza informações sobre a equipe, transporte dos insumos, preparação no local e cuidados de higiene. Os detalhes reais serão incluídos após confirmação.
             </p>
             <div className="border-l-2 border-[#C8521A] pl-5 py-1">
               <p className="font-serif text-lg text-[#071E15] italic">

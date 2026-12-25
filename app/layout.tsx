@@ -1,25 +1,10 @@
 import type { Metadata, Viewport } from 'next';
-import { Plus_Jakarta_Sans, Cormorant_Garamond } from 'next/font/google';
 import './globals.css';
+import { PREVIEW_ORIGIN } from '@/lib/seo';
 import { Navbar } from '@/components/layout/Navbar';
 import { Footer } from '@/components/layout/Footer';
 import { FloatingWhatsApp } from '@/components/layout/FloatingWhatsApp';
 import { TopPromotionBanner } from '@/components/layout/TopPromotionBanner';
-
-const sansFont = Plus_Jakarta_Sans({
-  variable: '--font-sans',
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  display: 'swap',
-});
-
-const serifFont = Cormorant_Garamond({
-  variable: '--font-serif',
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  style: ['normal', 'italic'],
-  display: 'swap',
-});
 
 export const viewport: Viewport = {
   width: 'device-width',
@@ -29,46 +14,10 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://sdeventos.com.br'),
-  title: {
-    default: 'SD Eventos | Buffet para Festas e Eventos em São Paulo',
-    template: '%s | SD Eventos',
-  },
-  description:
-    'Buffet a domicílio para aniversários, confraternizações, casamentos e eventos corporativos em São Paulo. Churrasco na brasa, finger foods e massas artesanais.',
-  keywords: [
-    'buffet a domicílio',
-    'churrasco para eventos',
-    'finger foods são paulo',
-    'festival de massas sp',
-    'buffet para casamento',
-    'buffet infantil',
-    'SD Eventos',
-  ],
-  authors: [{ name: 'SD Eventos' }],
-  creator: 'SD Eventos',
-  openGraph: {
-    type: 'website',
-    locale: 'pt_BR',
-    url: 'https://sdeventos.com.br',
-    siteName: 'SD Eventos',
-    title: 'SD Eventos | Buffet para Festas e Eventos em São Paulo',
-    description:
-      'Buffet a domicílio para aniversários, confraternizações, casamentos e eventos corporativos. Simule seu evento e solicite orçamento rápido.',
-    images: [
-      {
-        url: 'https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1200&q=80',
-        width: 1200,
-        height: 630,
-        alt: 'SD Eventos - Buffet a domicílio',
-      },
-    ],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'SD Eventos | Buffet a Domicílio',
-    description: 'Sabores que encantam. Momentos que ficam.',
-  },
+  metadataBase: new URL(PREVIEW_ORIGIN),
+  title: 'SD Eventos | Prévia de site Konnexy',
+  description: 'Modelo demonstrativo de site para buffet e eventos, com cardápios, galeria e simulador de orçamento.',
+  robots: { index: false, follow: true },
 };
 
 export default function RootLayout({
@@ -76,28 +25,12 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  // Schema.org Structured Data
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'FoodEstablishment',
-    name: 'SD Eventos',
-    description: 'Buffet a domicílio e serviços para festas e eventos corporativos e particulares.',
-    telephone: '+55 11 98406-6393',
-    areaServed: {
-      '@type': 'AdministrativeArea',
-      name: 'São Paulo, ABC e Região Metropolitana',
-    },
-    servesCuisine: 'Buffet brasileiro, Churrasco nobre, Massas artesanais, Finger foods',
-    priceRange: '$$',
-  };
-
   return (
-    <html lang="pt-BR" className={`${sansFont.variable} ${serifFont.variable} font-sans h-full antialiased`}>
+    <html lang="pt-BR" className="font-sans h-full antialiased">
       <head>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
       </head>
       <body className="min-h-full flex flex-col bg-[#FAF8F5] text-[#151D19] selection:bg-[#E0631B] selection:text-white">
         <TopPromotionBanner />

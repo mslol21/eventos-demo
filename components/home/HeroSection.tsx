@@ -18,7 +18,7 @@ export function HeroSection() {
       <div className="absolute inset-0 z-0 select-none">
         <Image
           src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=2400&q=90"
-          alt="Gastronomia refinada e mesa de buffet preparada pela SD Eventos"
+          alt="Imagem ilustrativa de gastronomia e mesa de buffet"
           fill
           priority
           sizes="100vw"

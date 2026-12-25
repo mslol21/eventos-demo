@@ -1,12 +1,8 @@
+import { previewMetadata } from '@/lib/seo';
 import React from 'react';
-import { Metadata } from 'next';
 import { EventBuilderWizard } from '@/components/event-builder/EventBuilderWizard';
 
-export const metadata: Metadata = {
-  title: 'Monte seu Evento | Simulador Digital de Buffet',
-  description:
-    'Simulador online oficial da SD Eventos. Escolha o cardápio, informe a quantidade de convidados, personalize opções e envie uma proposta organizada diretamente no WhatsApp.',
-};
+export const metadata = previewMetadata("/monte-seu-evento", "Simulador de orçamento para eventos", "Experimente a montagem de uma estimativa de buffet com quantidade de convidados, cardápio e adicionais. Prévia, não é uma reserva confirmada.");
 
 export default function MonteSeuEventoPage() {
   return (
@@ -20,7 +16,7 @@ export default function MonteSeuEventoPage() {
           Agora vamos falar sobre a sua festa.
         </h1>
         <p className="text-sm sm:text-base text-[#55635C] font-light leading-relaxed max-w-xl mx-auto">
-          Responda às etapas abaixo para calcular sua estimativa em tempo real e receber uma proposta personalizada no WhatsApp.
+          Responda às etapas abaixo para simular uma estimativa. O orçamento calculado é indicativo; preço, data e contratação dependem de confirmação.
         </p>
       </div>
 
