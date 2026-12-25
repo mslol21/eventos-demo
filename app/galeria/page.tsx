@@ -1,14 +1,10 @@
+import { previewMetadata } from '@/lib/seo';
 import React from 'react';
-import { Metadata } from 'next';
 import { GalleryGrid } from '@/components/gallery/GalleryGrid';
 import { COMPANY_CONFIG } from '@/data/company';
 import { InstagramIcon } from '@/components/ui/InstagramIcon';
 
-export const metadata: Metadata = {
-  title: 'Galeria de Fotos dos Nossos Eventos',
-  description:
-    'Veja fotos reais dos nossos buffets a domicílio: churrasco nobre na brasa, finger foods contemporâneos e festival de massas artesanais.',
-};
+export const metadata = previewMetadata("/galeria", "Galeria ilustrativa de eventos", "Explore imagens ilustrativas de gastronomia e montagens para demonstrar a apresentação de serviços em um site de buffet.");
 
 export default function GaleriaPage() {
   return (
@@ -23,7 +19,7 @@ export default function GaleriaPage() {
             Galeria de Eventos.
           </h1>
           <p className="text-base sm:text-lg text-[#55635C] font-light leading-relaxed mb-6">
-            Confira detalhes da apresentação, suculência dos pratos e a dedicação da equipe SD Eventos nas mais variadas comemorações em São Paulo e região.
+            Galeria de exemplo: as imagens ilustram a apresentação de cardápios e montagens; não são registros comprovados de eventos realizados pela SD Eventos.
           </p>
 
           <a

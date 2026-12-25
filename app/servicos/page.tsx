@@ -1,13 +1,9 @@
+import { previewMetadata } from '@/lib/seo';
 import React from 'react';
-import type { Metadata } from 'next';
 import { SERVICES_DATA } from '@/data/services';
 import { ServicesListClient } from '@/components/services/ServicesListClient';
 
-export const metadata: Metadata = {
-  title: 'Cardápios & Buffets a Domicílio',
-  description:
-    'Cardápios completos para festas e eventos em São Paulo: Churrasco na Brasa, Finger Foods & Coquetéis e Festival de Massas Artesanais com alimentação, equipe e descartáveis inclusos.',
-};
+export const metadata = previewMetadata("/servicos", "Cardápios de buffet e serviços", "Veja como um catálogo de buffet pode apresentar churrasco, massas e finger foods, com itens e condições de exemplo.");
 
 export default function ServicosPage() {
   return (
@@ -22,7 +18,7 @@ export default function ServicosPage() {
             Nossos Cardápios & Buffets.
           </h1>
           <p className="text-base sm:text-lg text-[#55635C] font-light leading-relaxed">
-            Estrutura profissional, ingredientes de alta qualidade e serviço atencioso. Conforme divulgação oficial da SD Eventos, todos os pacotes incluem alimentação completa, bebidas não alcoólicas, equipe e descartáveis.
+            Estrutura profissional, ingredientes de alta qualidade e serviço atencioso. No modelo apresentado, os pacotes exemplificam alimentação, bebidas não alcoólicas, equipe e descartáveis. A composição real deve ser confirmada com o responsável.
           </p>
         </div>
 

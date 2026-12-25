@@ -48,6 +48,9 @@ export function Navbar() {
           : 'bg-[#071E15] text-white border-b border-white/10 py-4 sm:py-5'
       }`}
     >
+      <p className="text-center text-[11px] sm:text-xs text-white/90 px-3 mb-2">
+        Prévia demonstrativa Konnexy • imagens, condições e disponibilidade sujeitas à confirmação.
+      </p>
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <div className="flex items-center justify-between">
           {/* Typographic Luxury Brand Mark */}

@@ -41,7 +41,7 @@ export default function ContatoPage() {
         {/* Editorial Header */}
         <div className="max-w-3xl mb-16 sm:mb-24">
           <p className="text-[11px] sm:text-xs uppercase tracking-[0.25em] text-[#C8521A] font-bold mb-3">
-            FALE CONOSCO • ATENDIMENTO OFICIAL
+            PRÉVIA • CANAIS DE ATENDIMENTO
           </p>
           <h1 className="font-serif text-4xl sm:text-6xl font-normal leading-[0.95] tracking-[-0.03em] text-[#071E15] mb-6">
             Planejando uma comemoração especial?
@@ -66,7 +66,7 @@ export default function ContatoPage() {
             <div className="space-y-6 text-xs sm:text-sm text-[#FAF8F5]/80 font-light">
               <div>
                 <p className="text-[11px] text-[#C5A059] uppercase tracking-wider font-semibold mb-1">
-                  WhatsApp Oficial
+                  WhatsApp configurado
                 </p>
                 <a
                   href={`https://wa.me/${company.whatsapp}`}
@@ -83,7 +83,7 @@ export default function ContatoPage() {
 
               <div>
                 <p className="text-[11px] text-[#C5A059] uppercase tracking-wider font-semibold mb-1">
-                  Instagram Oficial
+                  Instagram configurado
                 </p>
                 <a
                   href={company.instagramUrl}
@@ -132,7 +132,7 @@ export default function ContatoPage() {
               Envie uma mensagem direta
             </h2>
             <p className="text-xs sm:text-sm text-[#55635C] font-light mb-8">
-              Preencha os campos abaixo para abrir a conversa no WhatsApp com os seus dados já organizados.
+              O formulário prepara a conversa no WhatsApp; não confirma reserva ou contratação. Use os seus dados apenas se deseja iniciar contato.
             </p>
 
             <form onSubmit={handleSubmit} className="space-y-5">
