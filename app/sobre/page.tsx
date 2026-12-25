@@ -29,7 +29,7 @@ const PILLARS = [
   },
 ];
 
-export function SobrePage() {
+function SobrePage() {
   return (
     <div className="py-16 sm:py-28 bg-[#FAF7F2] text-[#121815]">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 space-y-24 sm:space-y-36">
